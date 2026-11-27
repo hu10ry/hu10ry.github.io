@@ -36,7 +36,7 @@
   },
   {
     "name": "VideoJS player",
-    "url": "./videojs-client/",
+    "url": "./videojs-client/src/",
     "note": "HTML video player made with VideoJS, supports opening entire folders and loads matching subtitle files.",
     "image_url": "./icons/videojs.png",
     "interpolate": true
