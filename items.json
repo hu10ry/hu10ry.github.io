@@ -1,28 +1,28 @@
 [
   {
     "name": "Angry Birds 2",
-    "url": "./games/angrybirds2/",
+    "url": "./AngryBirds2/",
     "note": "Ported by Reeyuki",
     "image_url": "./icons/angrybirds2.png",
     "interpolate": true
   },
   {
     "name": "Celeste",
-    "url": "./games/celeste/",
+    "url": "./celeste/",
     "note": "Ported by Mercury Workshop. Alternate url at celeste-2",
     "image_url": "./icons/celeste.png",
     "interpolate": false
   },
   {
     "name": "Animal Crossing (Dobutsu no Mori e+)",
-    "url": "./games/ac-gamecube/",
+    "url": "./ac-gamecube/",
     "note": "Ported by genizy (?)",
     "image_url": "./icons/ac-gamecube.png",
     "interpolate": true
   },
   {
     "name": "Nazi Zombies Portable",
-    "url": "./games/nzp/",
+    "url": "./nzp/",
     "note": "Created by the amazing NZP team",
     "image_url": "./icons/nzp.png",
     "interpolate": true
@@ -36,7 +36,7 @@
   },
   {
     "name": "VideoJS player",
-    "url": "./tools/video/",
+    "url": "./videojs-client/",
     "note": "HTML video player made with VideoJS, supports opening entire folders and loads matching subtitle files.",
     "image_url": "./icons/videojs.png",
     "interpolate": true
