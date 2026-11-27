@@ -40,5 +40,12 @@
     "note": "Run operating systems in your browser. Made by copy @ github.com/copy",
     "image_url": "./icons/copy.png",
     "interpolate": false
+  },
+    {
+    "name": "VideoJS player",
+    "url": "./tools/video/",
+    "note": "HTML video player made with VideoJS, supports opening entire folders and loads matching subtitle files.",
+    "image_url": "./icons/videojs.png",
+    "interpolate": true
   }
 ]
