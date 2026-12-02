@@ -1,0 +1,11 @@
+--2026-12-02 18:51:22--  https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Msdos-icon.svg/500px-Msdos-icon.svg.png?utm_source=commons.wikimedia.org
+Resolving thumb.wikimedia.org (thumb.wikimedia.org)... 198.35.26.224, 2620:0:863:ed1a::1
+Connecting to thumb.wikimedia.org (thumb.wikimedia.org)|198.35.26.224|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1565 (1.5K) [image/png]
+Saving to: ‘500px-Msdos-icon.svg.png?utm_source=commons.wikimedia.org’
+
+                    500px-Msdos-icon.sv   0%[                                                                                ]       0  --.-KB/s               500px-Msdos-icon.svg.png?utm_source=com 100%[===============================================================================>]   1.53K  --.-KB/s    in 0s      
+
+2026-12-02 18:51:22 (1.26 GB/s) - ‘500px-Msdos-icon.svg.png?utm_source=commons.wikimedia.org’ saved [1565/1565]
+
